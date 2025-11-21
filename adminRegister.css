@@ -1,0 +1,92 @@
+@charset "ISO-8859-1";
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #eef2f5;
+}
+
+.gov-banner {
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #002855;
+    color: white;
+    border-bottom: 5px solid #f57c00;
+}
+
+.banner-left img {
+    height: 80px;
+    margin-right: 20px;
+}
+
+.banner-right h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #ffcc00;
+}
+
+.banner-right h2 {
+    margin: 5px 0;
+    font-size: 18px;
+}
+
+.banner-right h3 {
+    margin-top: 8px;
+    font-size: 16px;
+    font-weight: normal;
+    color: #ffffff;
+    opacity: 0.8;
+}
+
+.form-section {
+    max-width: 600px;
+    background-color: #ffffff;
+    margin: 40px auto;
+    padding: 30px 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid #2e7d32;
+}
+
+.admin-form .form-row {
+    margin-bottom: 20px;
+}
+
+.admin-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.admin-form input[type="text"],
+.admin-form input[type="email"],
+.admin-form input[type="password"],
+.admin-form textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #bbb;
+    font-size: 14px;
+}
+
+.admin-form textarea {
+    resize: vertical;
+}
+
+.admin-form button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    background-color: #002855;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.admin-form button:hover {
+    background-color: #001b40;
+}
